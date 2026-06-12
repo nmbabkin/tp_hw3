@@ -1,0 +1,14 @@
+# Сгенерированные данные
+data/*.csv
+data/*.html
+local_data/
+
+# Node
+node_modules/
+
+# Прочее
+.DS_Store
+.idea/
+.vscode/
+__pycache__/
+*.pyc
